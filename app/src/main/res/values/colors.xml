@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="main_bg_start">#E0F2FE</color>
+    <color name="main_bg_mid">#EEF2FF</color>
+    <color name="main_bg_end">#F8FAFC</color>
+
+    <color name="brand_blue_500">#2563EB</color>
+    <color name="brand_blue_600">#1D4ED8</color>
+    <color name="brand_cyan_500">#06B6D4</color>
+    <color name="brand_emerald_500">#10B981</color>
+    <color name="brand_amber_500">#F59E0B</color>
+    <color name="brand_red_600">#DC2626</color>
+
+    <color name="ink_900">#0F172A</color>
+    <color name="ink_700">#334155</color>
+    <color name="ink_500">#64748B</color>
+    <color name="ink_300">#CBD5E1</color>
+    <color name="ink_200">#E2E8F0</color>
+    <color name="white_soft">#F8FAFC</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="glass_white_16">#29FFFFFF</color>
+    <color name="glass_white_28">#47FFFFFF</color>
+    <color name="glass_white_70">#B3FFFFFF</color>
+
+    <color name="alert_bg">#FFF7ED</color>
+    <color name="alert_text">#1F2937</color>
+    <color name="alert_bg_top">#FFF7ED</color>
+    <color name="alert_bg_bottom">#FFEDD5</color>
+    <color name="alert_card_bg">#FFFFFBEB</color>
+    <color name="alert_card_stroke">#FDE68A</color>
+</resources>
